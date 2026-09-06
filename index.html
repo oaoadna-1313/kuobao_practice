@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>國寶國文練功房・練習神器第三冊線上練習總部</title>
+<title>國寶國文練功房・練習神器全冊線上總部 (第1~3冊)</title>
 <style>
 :root {
   --primary: #4f46e5;
@@ -23,13 +23,37 @@ body {
   display: flex; flex-direction: column; align-items: center;
 }
 .header {
-  text-align: center; max-width: 800px; margin-bottom: 30px;
+  text-align: center; max-width: 900px; margin-bottom: 25px;
 }
-.title { font-size: 28px; font-weight: 900; color: var(--primary); margin: 0 0 10px 0; }
-.subtitle { font-size: 15px; color: var(--text-muted); margin: 0; line-height: 1.6; }
+.title { font-size: 32px; font-weight: 900; color: var(--primary); margin: 0 0 10px 0; }
+.subtitle { font-size: 15px; color: var(--text-muted); margin: 0 0 20px 0; line-height: 1.6; }
+
+/* 冊別切換標籤 */
+.volume-tabs {
+  display: flex; gap: 10px; justify-content: center; margin-bottom: 25px; flex-wrap: wrap;
+}
+.tab-btn {
+  background: white; border: 1.5px solid var(--border); padding: 10px 22px;
+  border-radius: 25px; font-size: 15px; font-weight: 700; color: var(--text);
+  cursor: pointer; transition: all 0.2s;
+}
+.tab-btn:hover, .tab-btn.active {
+  background: var(--primary); color: white; border-color: var(--primary);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+}
+
+.section-title {
+  width: 100%; max-width: 1040px; font-size: 22px; font-weight: 800;
+  margin: 25px 0 15px 0; color: #1e293b; display: flex; align-items: center; gap: 10px;
+}
+.section-title::before {
+  content: ""; display: inline-block; width: 6px; height: 22px;
+  background: var(--primary); border-radius: 3px;
+}
+
 .grid {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 18px; width: 100%; max-width: 960px;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px; width: 100%; max-width: 1040px; margin-bottom: 30px;
 }
 .card {
   background: white; border-radius: 16px; padding: 22px;
@@ -46,8 +70,12 @@ body {
   background: #eef2ff; color: var(--primary); font-size: 12px; font-weight: 800;
   padding: 4px 10px; border-radius: 6px; width: fit-content; margin-bottom: 10px;
 }
+.badge-b1 { background: #ecfdf5; color: #059669; }
+.badge-b2 { background: #eff6ff; color: #2563eb; }
+.badge-b3 { background: #fdf4ff; color: #c026d3; }
+
 .lesson-title { font-size: 18px; font-weight: 800; margin: 0 0 6px 0; color: var(--text); }
-.author { font-size: 13px; color: var(--text-muted); margin-bottom: 12px; }
+.author { font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
 .stats { font-size: 12px; color: #059669; font-weight: 600; line-height: 1.5; margin-bottom: 16px; }
 .btn-enter {
   background: var(--primary); color: white; padding: 10px 18px;
@@ -55,87 +83,243 @@ body {
   margin-top: auto;
 }
 .footer {
-  margin-top: 50px; text-align: center; color: var(--text-muted); font-size: 13px;
+  margin-top: 40px; text-align: center; color: var(--text-muted); font-size: 13px;
 }
 </style>
 </head>
 <body>
 
 <div class="header">
-  <h1 class="title">國寶國文練功房・練習神器第三冊線上練習總部</h1>
-  <p class="subtitle">翰林國中國文第三冊・注音國字詳解・改錯特訓・注釋填空・形音義拖曳・成語加油站・錯題本專區</p>
+  <h1 class="title">國寶國文練功房・練習神器線上總部</h1>
+  <p class="subtitle">翰林國中國文第 1~3 冊全套收錄・注音國字3D翻卡・改錯特訓・注釋填空・形音義拖曳・成語加油站・📓 錯題本專區</p>
+  
+  <div class="volume-tabs">
+    <button class="tab-btn active" onclick="filterVolume('all')">🌟 全冊總覽 (共26課)</button>
+    <button class="tab-btn" onclick="filterVolume('B1')">📘 第 1 冊 (國一上)</button>
+    <button class="tab-btn" onclick="filterVolume('B2')">📗 第 2 冊 (國一下)</button>
+    <button class="tab-btn" onclick="filterVolume('B3')">📕 第 3 冊 (國二上)</button>
+  </div>
 </div>
 
-<div class="grid">
-  <a class="card" href="b3l01-autumn.html">
-    <span class="badge">B3L01</span>
-    <h2 class="lesson-title">田園之秋選</h2>
-    <div class="author">作者/篇目：陳冠學</div>
-    <div class="stats">收錄概況：40題字音字形 / 3題改錯 / 18題注釋 / 3組形音義 / 19題成語</div>
-    <div class="btn-enter">進入練習神器 ➜</div>
-  </a>
-  <a class="card" href="b3l02-ancient-poems.html">
-    <span class="badge">B3L02</span>
-    <h2 class="lesson-title">古詩選</h2>
-    <div class="author">作者/篇目：迢迢牽牛星/慈烏夜啼</div>
-    <div class="stats">收錄概況：40題字音字形 / 2題改錯 / 19題注釋 / 3組形音義 / 10題成語</div>
-    <div class="btn-enter">進入練習神器 ➜</div>
-  </a>
-  <a class="card" href="b3l03-rainy-day.html">
-    <span class="badge">B3L03</span>
-    <h2 class="lesson-title">下雨天，真好</h2>
-    <div class="author">作者/篇目：琦君</div>
-    <div class="stats">收錄概況：32題字音字形 / 1題改錯 / 10題注釋 / 1組形音義 / 10題成語</div>
-    <div class="btn-enter">進入練習神器 ➜</div>
-  </a>
-  <a class="card" href="b3l04-lotus.html">
-    <span class="badge">B3L04</span>
-    <h2 class="lesson-title">愛蓮說</h2>
-    <div class="author">作者/篇目：周敦頤</div>
-    <div class="stats">收錄概況：40題字音字形 / 2題改錯 / 10題注釋 / 3組形音義 / 10題成語</div>
-    <div class="btn-enter">進入練習神器 ➜</div>
-  </a>
-  <a class="card" href="b3l05-beads-of-life.html">
-    <span class="badge">B3L05</span>
-    <h2 class="lesson-title">生命中的碎珠</h2>
-    <div class="author">作者/篇目：琹涵</div>
-    <div class="stats">收錄概況：30題字音字形 / 2題改錯 / 10題注釋 / 2組形音義 / 6題成語</div>
-    <div class="btn-enter">進入練習神器 ➜</div>
-  </a>
-  <a class="card" href="b3l06-birds.html">
-    <span class="badge">B3L06</span>
-    <h2 class="lesson-title">鳥</h2>
-    <div class="author">作者/篇目：梁實秋</div>
-    <div class="stats">收錄概況：40題字音字形 / 3題改錯 / 10題注釋 / 3組形音義 / 8題成語</div>
-    <div class="btn-enter">進入練習神器 ➜</div>
-  </a>
-  <a class="card" href="b3l07-justice-zhang.html">
-    <span class="badge">B3L07</span>
-    <h2 class="lesson-title">張釋之執法</h2>
-    <div class="author">作者/篇目：司馬遷《史記》</div>
-    <div class="stats">收錄概況：35題字音字形 / 4題改錯 / 12題注釋 / 2組形音義 / 18題成語</div>
-    <div class="btn-enter">進入練習神器 ➜</div>
-  </a>
-  <a class="card" href="b3l09-blooming-tree.html">
-    <span class="badge">B3L09</span>
-    <h2 class="lesson-title">一棵開花的樹</h2>
-    <div class="author">作者/篇目：席慕蓉</div>
-    <div class="stats">收錄概況：35題字音字形 / 2題改錯 / 6題注釋 / 2組形音義 / 19題成語</div>
-    <div class="btn-enter">進入練習神器 ➜</div>
-  </a>
-  <a class="card" href="b3self01-shishuo-xinyu.html">
-    <span class="badge">B3自學1</span>
-    <h2 class="lesson-title">世說新語選</h2>
-    <div class="author">作者/篇目：劉義慶</div>
-    <div class="stats">收錄概況：16題字音字形 / 1題改錯 / 16題注釋 / 1組形音義 / 18題成語</div>
-    <div class="btn-enter">進入練習神器 ➜</div>
-  </a>
+<div id="cards-container" style="width:100%; max-width:1040px;">
+  <div class="volume-section" data-vol="B1">
+    <div class="section-title">📘 第 1 冊 (國一上) 練習神器</div>
+    <div class="grid">
+      <a class="card" href="b1l01-summer-night.html">
+        <span class="badge badge-b1">B1L01</span>
+        <h2 class="lesson-title">夏夜</h2>
+        <div class="author">作者/篇目：楊喚</div>
+        <div class="stats">收錄概況：注音國字30題、改錯3題、注釋8題、形音義3組、成語34題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b1l03-mothers-teaching.html">
+        <span class="badge badge-b1">B1L03</span>
+        <h2 class="lesson-title">母親的教誨</h2>
+        <div class="author">作者/篇目：胡適</div>
+        <div class="stats">收錄概況：注音國字34題、改錯2題、注釋14題、形音義3組、成語33題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b1l04-analects.html">
+        <span class="badge badge-b1">B1L04</span>
+        <h2 class="lesson-title">論語選</h2>
+        <div class="author">作者/篇目：孔子及其弟子</div>
+        <div class="stats">收錄概況：注音國字35題、改錯3題、注釋10題、形音義3組、成語35題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b1l05-sight-of-fathers-back.html">
+        <span class="badge badge-b1">B1L05</span>
+        <h2 class="lesson-title">背影</h2>
+        <div class="author">作者/篇目：朱自清</div>
+        <div class="stats">收錄概況：注音國字38題、改錯4題、注釋21題、形音義3組、成語32題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b1l06-heart-prisoner.html">
+        <span class="badge badge-b1">B1L06</span>
+        <h2 class="lesson-title">心囚</h2>
+        <div class="author">作者/篇目：杏林子</div>
+        <div class="stats">收錄概況：注音國字38題、改錯4題、注釋13題、形音義3組、成語31題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b1l07-childhood-memories.html">
+        <span class="badge badge-b1">B1L07</span>
+        <h2 class="lesson-title">兒時記趣</h2>
+        <div class="author">作者/篇目：沈復</div>
+        <div class="stats">收錄概況：注音國字31題、改錯3題、注釋20題、形音義3組、成語40題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b1l08-friendship.html">
+        <span class="badge badge-b1">B1L08</span>
+        <h2 class="lesson-title">朋友相交</h2>
+        <div class="author">作者/篇目：陳之藩</div>
+        <div class="stats">收錄概況：注音國字28題、改錯2題、注釋18題、形音義3組、成語30題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b1l09-musician-and-basketball-star.html">
+        <span class="badge badge-b1">B1L09</span>
+        <h2 class="lesson-title">音樂家與職籃巨星</h2>
+        <div class="author">作者/篇目：王溢嘉</div>
+        <div class="stats">收錄概況：注音國字35題、改錯3題、注釋17題、形音義3組、成語29題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b1self01-ancient-myths-fables.html">
+        <span class="badge badge-b1">B1自學1</span>
+        <h2 class="lesson-title">古代神話與寓言選</h2>
+        <div class="author">作者/篇目：山海經/莊子/戰國策等</div>
+        <div class="stats">收錄概況：注音國字22題、改錯2題、注釋8題、形音義2組、成語27題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+    </div>
+  </div>
+  <div class="volume-section" data-vol="B2">
+    <div class="section-title">📗 第 2 冊 (國一下) 練習神器</div>
+    <div class="grid">
+      <a class="card" href="b2l01-sound-clock.html">
+        <span class="badge badge-b2">B2L01</span>
+        <h2 class="lesson-title">聲音鐘</h2>
+        <div class="author">作者/篇目：陳冠學</div>
+        <div class="stats">收錄概況：注音國字35題、改錯2題、注釋10題、形音義3組、成語21題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b2l03-paper-boat-impression.html">
+        <span class="badge badge-b2">B2L03</span>
+        <h2 class="lesson-title">紙船印象</h2>
+        <div class="author">作者/篇目：洪醒夫</div>
+        <div class="stats">收錄概況：注音國字28題、改錯1題、注釋19題、形音義3組、成語22題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b2l04-short-poems.html">
+        <span class="badge badge-b2">B2L04</span>
+        <h2 class="lesson-title">小詩選</h2>
+        <div class="author">作者/篇目：白靈 (風) / 杜十三 (跳水)</div>
+        <div class="stats">收錄概況：注音國字38題、改錯2題、注釋8題、形音義3組、成語19題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b2l05-jinti-poems.html">
+        <span class="badge badge-b2">B2L05</span>
+        <h2 class="lesson-title">近體詩選</h2>
+        <div class="author">作者/篇目：李白 / 杜甫 / 王之渙</div>
+        <div class="stats">收錄概況：注音國字30題、改錯2題、注釋14題、形音義2組、成語14題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b2l07-biography-of-five-willows.html">
+        <span class="badge badge-b2">B2L07</span>
+        <h2 class="lesson-title">五柳先生傳</h2>
+        <div class="author">作者/篇目：陶淵明</div>
+        <div class="stats">收錄概況：注音國字27題、改錯3題、注釋25題、形音義3組、成語23題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b2l08-modern-pineapple-cake.html">
+        <span class="badge badge-b2">B2L08</span>
+        <h2 class="lesson-title">摩登土產鳳梨酥</h2>
+        <div class="author">作者/篇目：焦桐</div>
+        <div class="stats">收錄概況：注音國字36題、改錯1題、注釋11題、形音義3組、成語22題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b2l09-thanks-to-heaven.html">
+        <span class="badge badge-b2">B2L09</span>
+        <h2 class="lesson-title">謝天</h2>
+        <div class="author">作者/篇目：陳之藩</div>
+        <div class="stats">收錄概況：注音國字24題、改錯2題、注釋14題、形音義3組、成語27題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b2self01-liuchao-zhiguai.html">
+        <span class="badge badge-b2">B2自學1</span>
+        <h2 class="lesson-title">六朝志怪小說選</h2>
+        <div class="author">作者/篇目：曹丕《列異傳》</div>
+        <div class="stats">收錄概況：注音國字24題、改錯3題、注釋18題、形音義2組、成語20題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+    </div>
+  </div>
+  <div class="volume-section" data-vol="B3">
+    <div class="section-title">📕 第 3 冊 (國二上) 練習神器</div>
+    <div class="grid">
+      <a class="card" href="b3l01-autumn.html">
+        <span class="badge badge-b3">B3L01</span>
+        <h2 class="lesson-title">田園之秋選</h2>
+        <div class="author">作者/篇目：陳冠學</div>
+        <div class="stats">收錄概況：注音國字40題、改錯3題、注釋18題、形音義3組、成語19題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b3l02-ancient-poems.html">
+        <span class="badge badge-b3">B3L02</span>
+        <h2 class="lesson-title">古詩選</h2>
+        <div class="author">作者/篇目：迢迢牽牛星 / 慈烏夜啼</div>
+        <div class="stats">收錄概況：注音國字40題、改錯2題、注釋19題、形音義3組、成語10題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b3l03-rainy-day.html">
+        <span class="badge badge-b3">B3L03</span>
+        <h2 class="lesson-title">下雨天，真好</h2>
+        <div class="author">作者/篇目：琦君</div>
+        <div class="stats">收錄概況：注音國字32題、改錯1題、注釋10題、形音義1組、成語10題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b3l04-lotus.html">
+        <span class="badge badge-b3">B3L04</span>
+        <h2 class="lesson-title">愛蓮說</h2>
+        <div class="author">作者/篇目：周敦頤</div>
+        <div class="stats">收錄概況：注音國字40題、改錯2題、注釋10題、形音義3組、成語10題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b3l05-beads-of-life.html">
+        <span class="badge badge-b3">B3L05</span>
+        <h2 class="lesson-title">生命中的碎珠</h2>
+        <div class="author">作者/篇目：琹涵</div>
+        <div class="stats">收錄概況：注音國字30題、改錯2題、注釋10題、形音義2組、成語6題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b3l06-birds.html">
+        <span class="badge badge-b3">B3L06</span>
+        <h2 class="lesson-title">鳥</h2>
+        <div class="author">作者/篇目：梁實秋</div>
+        <div class="stats">收錄概況：注音國字40題、改錯3題、注釋10題、形音義3組、成語8題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b3l07-justice-zhang.html">
+        <span class="badge badge-b3">B3L07</span>
+        <h2 class="lesson-title">張釋之執法</h2>
+        <div class="author">作者/篇目：司馬遷《史記》</div>
+        <div class="stats">收錄概況：注音國字35題、改錯4題、注釋12題、形音義2組、成語18題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b3l09-blooming-tree.html">
+        <span class="badge badge-b3">B3L09</span>
+        <h2 class="lesson-title">一棵開花的樹</h2>
+        <div class="author">作者/篇目：席慕蓉</div>
+        <div class="stats">收錄概況：注音國字35題、改錯2題、注釋6題、形音義2組、成語19題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+      <a class="card" href="b3self01-shishuo-xinyu.html">
+        <span class="badge badge-b3">B3自學1</span>
+        <h2 class="lesson-title">世說新語選</h2>
+        <div class="author">作者/篇目：劉義慶</div>
+        <div class="stats">收錄概況：注音國字16題、改錯1題、注釋16題、形音義1組、成語18題</div>
+        <div class="btn-enter">進入練習神器 ➜</div>
+      </a>
+    </div>
+  </div>
 </div>
 
 <div class="footer">
   <p style="font-weight:bold; color:#f59e0b; font-size:16px;">只要有心，人人都是國文神！</p>
   <p>𖤐本系列練習神器由 Gemini 生成，龍門國中黃于珊、王斐亭老師製作𖤐</p>
 </div>
+
+<script>
+function filterVolume(vol) {
+  document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+  event.target.classList.add('active');
+  
+  document.querySelectorAll('.volume-section').forEach(sec => {
+    if (vol === 'all' || sec.dataset.vol === vol) {
+      sec.style.display = 'block';
+    } else {
+      sec.style.display = 'none';
+    }
+  });
+}
+</script>
 
 </body>
 </html>

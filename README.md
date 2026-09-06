@@ -1,6 +1,6 @@
 # 國寶國文練功房【練習神器】線上題庫系統
 
-本專案收錄國中翰林版國文第三冊（國二上）各課之「國寶國文練功房【練習神器】」互動教學網頁，支援電腦與行動裝置瀏覽學習。
+本專案收錄國中翰林版國文**第 1 冊（國一上）、第 2 冊（國一下）、第 3 冊（國二上）**共 26 課之「國寶國文練功房【練習神器】」互動教學網頁，支援電腦與行動裝置（RWD）離線學習。
 
 🌐 **GitHub Pages 線上總入口**：[https://oaoadna-1313.github.io/kuobao_practice/](https://oaoadna-1313.github.io/kuobao_practice/)
 
@@ -9,30 +9,58 @@
 ## 📖 核心功能與特色
 
 1. **五大互動模組**：
-   - **字音字形精熟專區**：40 題國字注音即時回饋、智慧擬真手寫板、完整解析。
-   - **改錯字特訓專區**：10 題段落文句即時找錯與修正。
-   - **注釋精熟填空專區**：10 題關鍵詞語挖空練習。
-   - **形音義辨析對照**：初階拖曳分類（10 題）與進階多組拖曳（10 題）。
-   - **成語加油站**：10 題成語典故釋義與情境選擇題。
+   - **字音字形精熟專區**：3D 翻卡互動、即時詳解（含詞義與字義）、手寫板輔助。
+   - **改錯字特訓專區**：段落情境短文即時抓漏、精準對照訂正筆記。
+   - **注釋精熟填空專區**：核心關鍵詞遮罩背誦、一鍵遮住/顯示切換。
+   - **形音義辨析對照**：初階遮罩表格與進階拖曳填空（拖曳/點選雙操作）。
+   - **成語加油站**：題幹簡潔規範、即時選項釋義全展開、四選一情境測驗。
 2. **📓 錯題本專區 (LocalStorage)**：
    - 答錯或標記不熟之題目自動收錄，瀏覽器本地持久保存。
-   - 支援「錯題翻卡特訓」與「錯題測驗特訓」模式。
-   - 支援「複製全部錯題」與「下載錯題本」匯出功能。
-3. **無障礙響應式設計**：
-   - 支援純前端離線運作，無需後端伺服器，載入極速。
+   - 支援「錯題翻卡特訓」（學會即消滅）與「錯題實戰測驗特訓」模式。
+   - 支援「複製全部錯題」純文字排版與「下載錯題本 (.txt)」或直接列印功能。
+3. **極速響應式設計**：
+   - 純前端單一 HTML 架構，支援完全離線運作，手機/平板/電腦自適應。
 
 ---
 
-## 📚 各課線上練習神器直接連結
+## 📚 全冊線上練習神器快速連結
 
-| 課次代碼 | 課次名稱 | 篇名 / 作者 | 線上練習網址 (點擊直接練習) |
+### 🌟 總入口首頁
+- 🌐 [全冊線上練習總部 (首頁)](https://oaoadna-1313.github.io/kuobao_practice/index.html)
+
+### 📘 第 1 冊 (國一上)
+| 課次代碼 | 課次名稱 | 篇名 / 作者 | 線上練習網址 (點擊直接開啟) |
 | :---: | :--- | :--- | :--- |
-| **總入口** | **全冊入口導覽首頁** | 國寶國文練功房全冊入口 | [進入首頁](https://oaoadna-1313.github.io/kuobao_practice/index.html) |
+| **B1L01** | 第一課 夏夜 | 夏夜（楊喚） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l01-summer-night.html) |
+| **B1L03** | 第三課 母親的教誨 | 母親的教誨（胡適） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l03-mothers-teaching.html) |
+| **B1L04** | 第四課 論語選 | 論語選（孔子及其弟子） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l04-analects.html) |
+| **B1L05** | 第五課 背影 | 背影（朱自清） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l05-sight-of-fathers-back.html) |
+| **B1L06** | 第六課 心囚 | 心囚（杏林子） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l06-heart-prisoner.html) |
+| **B1L07** | 第七課 兒時記趣 | 兒時記趣（沈復） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l07-childhood-memories.html) |
+| **B1L08** | 第八課 朋友相交 | 朋友相交（陳之藩） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l08-friendship.html) |
+| **B1L09** | 第九課 音樂家與職籃巨星 | 音樂家與職籃巨星（王溢嘉） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l09-musician-and-basketball-star.html) |
+| **B1自學1** | 自學一 古代神話與寓言選 | 古代神話與寓言選 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1self01-ancient-myths-fables.html) |
+
+### 📗 第 2 冊 (國一下)
+| 課次代碼 | 課次名稱 | 篇名 / 作者 | 線上練習網址 (點擊直接開啟) |
+| :---: | :--- | :--- | :--- |
+| **B2L01** | 第一課 聲音鐘 | 聲音鐘（陳冠學） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l01-sound-clock.html) |
+| **B2L03** | 第三課 紙船印象 | 紙船印象（洪醒夫） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l03-paper-boat-impression.html) |
+| **B2L04** | 第四課 小詩選 | 小詩選（風/跳水） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l04-short-poems.html) |
+| **B2L05** | 第五課 近體詩選 | 近體詩選（李白/杜甫/王之渙） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l05-jinti-poems.html) |
+| **B2L07** | 第七課 五柳先生傳 | 五柳先生傳（陶淵明） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l07-biography-of-five-willows.html) |
+| **B2L08** | 第八課 摩登土產鳳梨酥 | 摩登土產鳳梨酥（焦桐） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l08-modern-pineapple-cake.html) |
+| **B2L09** | 第九課 謝天 | 謝天（陳之藩） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l09-thanks-to-heaven.html) |
+| **B2自學1** | 自學一 六朝志怪小說選 | 定伯賣鬼（曹丕） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2self01-liuchao-zhiguai.html) |
+
+### 📕 第 3 冊 (國二上)
+| 課次代碼 | 課次名稱 | 篇名 / 作者 | 線上練習網址 (點擊直接開啟) |
+| :---: | :--- | :--- | :--- |
 | **B3L01** | 第一課 田園之秋選 | 田園之秋選（陳冠學） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l01-autumn.html) |
 | **B3L02** | 第二課 古詩選 | 迢迢牽牛星、慈烏夜啼（白居易） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l02-ancient-poems.html) |
 | **B3L03** | 第三課 下雨天，真好 | 下雨天，真好（琦君） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l03-rainy-day.html) |
 | **B3L04** | 第四課 愛蓮說 | 愛蓮說（周敦頤） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l04-lotus.html) |
-| **B3L05** | 第五課 生活中的碎珠 | 生活中的碎珠（董橋） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l05-beads-of-life.html) |
+| **B3L05** | 第五課 生活中的碎珠 | 生活中的碎珠（琹涵） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l05-beads-of-life.html) |
 | **B3L06** | 第六課 鳥 | 鳥（梁實秋） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l06-birds.html) |
 | **B3L07** | 第七課 張釋之執法 | 張釋之執法（司馬遷） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l07-justice-zhang.html) |
 | **B3L09** | 第九課 一棵開花的樹 | 一棵開花的樹（席慕蓉） | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l09-blooming-tree.html) |
@@ -40,16 +68,5 @@
 
 ---
 
-## 📁 檔案清單說明
-
-- index.html：入口首頁（卡片式導覽與全冊各課捷徑）
-- 3l01-autumn.html：第一課 田園之秋選
-- 3l02-ancient-poems.html：第二課 古詩選
-- 3l03-rainy-day.html：第三課 下雨天，真好
-- 3l04-lotus.html：第四課 愛蓮說
-- 3l05-beads-of-life.html：第五課 生活中的碎珠
-- 3l06-birds.html：第六課 鳥
-- 3l07-justice-zhang.html：第七課 張釋之執法
-- 3l09-blooming-tree.html：第九課 一棵開花的樹
-- 3self01-shishuo-xinyu.html：自學一 世說新語選
-- 國寶國文練功房練習神器_部署清單.xlsx：完整部署中英對照與題數統計表
+## 📁 部署清單說明
+- `國寶國文練功房練習神器_部署清單.xlsx`：完整收錄全冊 26 課之中英文檔名對照、線上連結與題數統計表。
