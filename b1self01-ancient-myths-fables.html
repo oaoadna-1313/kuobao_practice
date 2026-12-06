@@ -488,15 +488,7 @@ body.mode-advanced {
         <input type="radio" name="qType" value="char" checked>
         <div class="type-card-info">
           <span class="type-badge" style="background:#4f46e5;">國字注音</span>
-          <span class="type-desc">40 題・看題目答注音與詞字解釋</span>
-        </div>
-      </label>
-
-      <label class="type-card-label">
-        <input type="radio" name="qType" value="fix">
-        <div class="type-card-info">
-          <span class="type-badge" style="background:#0d9488;">改錯字特訓</span>
-          <span class="type-desc">3 大短文・12 錯字精準抓漏</span>
+          <span class="type-desc">22 題・看題目答注音與詞字解釋</span>
         </div>
       </label>
 
@@ -504,23 +496,7 @@ body.mode-advanced {
         <input type="radio" name="qType" value="def">
         <div class="type-card-info">
           <span class="type-badge" style="background:#9333ea;">注釋填空</span>
-          <span class="type-desc">18 題・關鍵詞遮罩背誦加深記憶</span>
-        </div>
-      </label>
-
-      <label class="type-card-label">
-        <input type="radio" name="qType" value="ss_basic">
-        <div class="type-card-info">
-          <span class="type-badge" style="background:#0284c7;">形音義 (初階)</span>
-          <span class="type-desc">表格記憶・滂/霹/懾等字音義辨析</span>
-        </div>
-      </label>
-
-      <label class="type-card-label">
-        <input type="radio" name="qType" value="ss_adv">
-        <div class="type-card-info">
-          <span class="type-badge" style="background:#2563eb;">形音義 (進階)</span>
-          <span class="type-desc">拖曳填空・左側銀行與即時錯誤標記</span>
+          <span class="type-desc">8 題・紅框關鍵詞遮罩背誦加深記憶</span>
         </div>
       </label>
 
@@ -528,7 +504,7 @@ body.mode-advanced {
         <input type="radio" name="qType" value="idiom_def">
         <div class="type-card-info">
           <span class="type-badge" style="background:#059669;">成語 (看解釋)</span>
-          <span class="type-desc">10 題・看解釋四選一與釋義展開</span>
+          <span class="type-desc">19 題・看解釋四選一與釋義展開</span>
         </div>
       </label>
 
@@ -540,7 +516,7 @@ body.mode-advanced {
         </div>
       </label>
 
-      <label class="type-card-label" style="background:#fff1f2; border-color:#fecdd3;">
+      <label class="type-card-label" style="background:#fff1f2; border-color:#fecdd3; grid-column: 1 / -1;">
         <input type="radio" name="qType" value="wrong_book">
         <div class="type-card-info">
           <span class="type-badge" style="background:#e11d48;">📓 錯題本專區</span>
@@ -737,16 +713,8 @@ body.mode-advanced {
             <div class="wb-stat-label">國字注音</div>
         </div>
         <div class="wb-stat-card">
-            <div class="wb-stat-num" id="wb-stat-fix">0</div>
-            <div class="wb-stat-label">改錯字</div>
-        </div>
-        <div class="wb-stat-card">
             <div class="wb-stat-num" id="wb-stat-def">0</div>
             <div class="wb-stat-label">注釋填空</div>
-        </div>
-        <div class="wb-stat-card">
-            <div class="wb-stat-num" id="wb-stat-ss">0</div>
-            <div class="wb-stat-label">形音義辨析</div>
         </div>
         <div class="wb-stat-card">
             <div class="wb-stat-num" id="wb-stat-idiom">0</div>
@@ -780,9 +748,7 @@ body.mode-advanced {
     <div class="wb-filter-bar" id="wb-filter-bar">
         <button class="wb-filter-btn active" onclick="filterWrongBook('all', this)">全部錯題</button>
         <button class="wb-filter-btn" onclick="filterWrongBook('char', this)">🔤 國字注音</button>
-        <button class="wb-filter-btn" onclick="filterWrongBook('fix', this)">✍️ 改錯字</button>
         <button class="wb-filter-btn" onclick="filterWrongBook('def', this)">📖 注釋填空</button>
-        <button class="wb-filter-btn" onclick="filterWrongBook('ss', this)">🔥 形音義</button>
         <button class="wb-filter-btn" onclick="filterWrongBook('idiom', this)">🌟 成語</button>
     </div>
 
@@ -798,9 +764,9 @@ const QUIZ_TITLE = "B1自學1古代神話與寓言選";
 const APP_TITLE = "B1自學1古代神話與寓言選_國寶國文練功房[練習神器]";
 
 const RAW_CHAR_DATA = [{"num":1,"idiom":"餘「ㄐㄧˋ」猶存","sound":"悸","phraseDef":"凶險大難或恐怖威脅雖已消退，但內心殘存的心跳加速心驚恐慌依然縈繞未消。","charDef":"悸，心跳心驚、因恐懼而心顫動悸。","targetChar":"ㄐㄧˋ"},{"num":2,"idiom":"五「嶽」名山","sound":"ㄩㄝˋ","phraseDef":"中華古代天子巡狩封禪祭祀的五大崇高名山（泰、華、衡、恆、嵩山）。","charDef":"嶽，音ㄩㄝˋ，巍峨崇高的大山嶽山。","targetChar":"嶽"},{"num":3,"idiom":"混「沌」","sound":"ㄉㄨㄣˋ","phraseDef":"盤古開天闢地以前天地宇宙清濁混一、尚未分出日月陰陽的原始虛無混沌態。","charDef":"沌，音ㄉㄨㄣˋ，模糊迷濛不分清濁混沌貌。","targetChar":"沌"},{"num":4,"idiom":"「湣」王","sound":"ㄇㄧㄣˇ","phraseDef":"戰國時代齊湣王，聽竽喜好獨奏，導致在樂隊中濫竽充數的南郭先生倉皇逃跑。","charDef":"湣，音ㄇㄧㄣˇ，古代諸侯帝王諡號字。","targetChar":"湣"},{"num":5,"idiom":"活「ㄅㄥˋ」亂跳","sound":"蹦","phraseDef":"生機蓬勃健壯歡悅、歡喜雀躍跳動不停的鮮活模樣姿態。","charDef":"蹦，歡躍跳動躍起。","targetChar":"ㄅㄥˋ"},{"num":6,"idiom":"「ㄆㄧˋ」美","sound":"媲","phraseDef":"品質美好才智品德足以與最優秀卓越之人事物互相匹敵媲美並列。","charDef":"媲，比照相匹相比敵。","targetChar":"ㄆㄧˋ"},{"num":7,"idiom":"暖風吹「拂」","sound":"ㄈㄨˊ","phraseDef":"春日溫暖和煦的春風輕柔細緻地拂掠擦過山川原野與行人臉龐。","charDef":"拂，音ㄈㄨˊ，輕拭擦過微掃吹拂。","targetChar":"拂"},{"num":8,"idiom":"「擎」天大柱","sound":"ㄑㄧㄥˊ","phraseDef":"高聳入雲高高托住無垠青天蒼穹的巨型天柱，比喻獨力支撐大局的中流砥柱。","charDef":"擎，音ㄑㄧㄥˊ，高高向上舉托舉起。","targetChar":"擎"},{"num":9,"idiom":"欺「ㄇㄥ」","sound":"矇","phraseDef":"耍弄虛假詭計或謊言以矇蔽雙眼、愚弄欺騙善良忠直之人。","charDef":"矇，欺瞞矇蔽掩人耳目。","targetChar":"ㄇㄥ"},{"num":10,"idiom":"骨「髓」","sound":"ㄙㄨㄟˇ","phraseDef":"充塞在骨骼深處腔體中負責造血營養骨骼的脂狀深層軟質髓質。","charDef":"髓，音ㄙㄨㄟˇ，骨腔深處骨髓骨汁。","targetChar":"髓"},{"num":11,"idiom":"「ㄈㄥˋ」祿","sound":"俸","phraseDef":"歷代國家政府按時頒發給在朝仕宦官員的官職俸銀薪糧報酬。","charDef":"俸，官員領取之法定薪俸祿米。","targetChar":"ㄈㄥˋ"},{"num":12,"idiom":"宣王「說」之","sound":"ㄩㄝˋ","phraseDef":"戰國齊宣王生性喜好排場，聽到三百人盛大合奏吹竽內心感到極為喜悅歡心。","charDef":"說，音ㄩㄝˋ，通「悅」，喜愛歡悅心動。","targetChar":"說"},{"num":13,"idiom":"使人吹「竽」","sound":"ㄩˊ","phraseDef":"招攬派遣樂師吹奏古代以竹管編排簧片發聲的宮廷雅樂簧管樂器。","charDef":"竽，音ㄩˊ，古代竹管簧鳴樂器名。","targetChar":"竽"},{"num":14,"idiom":"神「ㄑㄧˊ」保佑","sound":"祇","phraseDef":"天地神明保佑社稷黎民安居樂業、五穀豐登天下無災。","charDef":"祇，地神地祇，泛指天地神靈。","targetChar":"ㄑㄧˊ"},{"num":15,"idiom":"考「ㄏㄜˊ」屬下","sound":"核（覈）","phraseDef":"主管嚴正審查考查部屬平時的工作操守、績效成效以定升遷黜陟。","charDef":"核，查驗考覈審核考評。","targetChar":"ㄏㄜˊ"},{"num":16,"idiom":"受傷未「ㄩˋ」","sound":"癒","phraseDef":"肢體遭受傷殘刀劍創傷，瘡口尚未徹底痊癒平復癒合結痂。","charDef":"癒，疾病創傷痊癒康復平復。","targetChar":"ㄩˋ"},{"num":17,"idiom":"「羸」弱","sound":"ㄌㄟˊ","phraseDef":"身體長期多病骨瘦如柴、虛弱無力弱不禁風衰微不堪。","charDef":"羸，音ㄌㄟˊ，瘦弱虛羸疲弱不堪。","targetChar":"羸"},{"num":18,"idiom":"「ㄋㄧㄝ ㄙㄨˋ」土偶","sound":"捏塑","phraseDef":"用黃土加水用手精心揉捏、揉合塑造成人體或神靈造像泥胎。","charDef":"捏塑，揉捏雕塑造型泥胎。","targetChar":"ㄋㄧㄝ ㄙㄨˋ"},{"num":19,"idiom":"女「媧」","sound":"ㄨㄚ","phraseDef":"上古神話中摶黃土創造人類、熔煉五彩巨石以修補天穹的偉大人文始祖神聖。","charDef":"媧，音ㄨㄚ，女媧始祖女神聖號字。","targetChar":"媧"},{"num":20,"idiom":"「夸」父逐日","sound":"ㄎㄨㄚ","phraseDef":"神話巨神夸父為探索光明奔跑逐日直至渴死化為桃林。比喻宏偉不屈的探求壯志。","charDef":"夸，音ㄎㄨㄚ，古神話巨神名用字。","targetChar":"夸"},{"num":21,"idiom":"「行」家","sound":"ㄏㄤˊ","phraseDef":"在某特定行業領域或專業技藝中經驗老到、極為嫻熟通達的內行高手名家。","charDef":"行，音ㄏㄤˊ，行業行當內行之事。","targetChar":"行"},{"num":22,"idiom":"血「液」","sound":"ㄧㄝˋ","phraseDef":"在心臟血管循環系統中晝夜不息循環流動、運輸氧氣養分的生命紅色流體體液。","charDef":"液，音ㄧㄝˋ，流質汁液體液汁水。","targetChar":"液"}];
-const RAW_FIX_DATA = [{"question": "1. 愚公移山與后羿射日是家寓 戶曉的神話傳說，古人借此告介 後代，只要抱持恆心、不畏艱難，終能克難成功；反之若望 自尊大、夜郎自大，必遭置 失敗。", "core": "喻誡妄致", "answer": "寓➔「喻」戶曉、介➔告「誡」、望➔「妄」自尊大、置➔遭「致」。", "note": "【錯別字精準對照】：<br>• 寓➔喻：家喻戶曉指每家每戶都明白知曉。<br>• 介➔誡：告誡指警告勸戒。<br>• 望➔妄：妄自尊大指狂妄自大。<br>• 置➔致：遭致指引起、招致不好的後果。"}, {"question": "2. 戰國策中的寓言故事深入淺出，例如濫竽充數告誡我們不可投機取巧、混水模 魚；黔驢技窮提醒我們若無真實才幹，終有被看穿的一天，這些哲理令人深省 。", "core": "摸", "answer": "模➔混水「摸」魚。", "note": "【錯別字精準對照】：<br>• 模➔摸：混水摸魚比喻趁混亂時撈取不正當的利益。"}];
-const RAW_DEF_DATA = ["*與日逐走*：指追著太陽跑。走，跑。", "*入日*：此指靠近太陽。", "*大澤*：面積廣大的湖泊。", "*鄧林*：即樹林。", "*處士*：泛指未做過官的讀書人。", "*說*：通「悅」，喜悅。", "*廩食*：公家供給的糧食，此指俸祿。", "*以*：比照。"];
-const RAW_SS_DATA = [{"title":"【字形音義重點辨析】第 1 組：悸 vs 沌 vs 湣 vs 嶽","candidates":[{"t":"悸","z":"ㄐㄧˋ"},{"t":"沌","z":"ㄉㄨㄣˋ"},{"t":"湣","z":"ㄇㄧㄣˇ"},{"t":"嶽","z":"ㄩㄝˋ"}],"questions":[{"pre":"經歷了那場驚險的火災浩劫，倖存者至今依然心有餘","char":"悸","zhu":"ㄐㄧˋ","post":"。","pos":"動","def":"恐懼發抖"},{"pre":"神話傳說遠古時代宇宙一片混","char":"沌","zhu":"ㄉㄨㄣˋ","post":"，直到盤古開闢天地。","pos":"形","def":"混沌：糊塗未分貌"},{"pre":"戰國時期齊","char":"湣","zhu":"ㄇㄧㄣˇ","post":"王喜好吹竽，濫竽充數者因此無所遁形。","pos":"名","def":"古代帝王諡號"},{"pre":"泰山雄居五","char":"嶽","zhu":"ㄩㄝˋ","post":"之首，自古為帝王封禪登臨之聖山。","pos":"名","def":"高大的山嶽"}]},{"title":"【字形音義重點辨析】第 2 組：蹦 vs 媲 vs 拂 vs 擎","candidates":[{"t":"蹦","z":"ㄅㄥˋ"},{"t":"媲","z":"ㄆㄧˋ"},{"t":"拂","z":"ㄈㄨˊ"},{"t":"擎","z":"ㄑㄧㄥˊ"}],"questions":[{"pre":"看見草地上活","char":"蹦","zhu":"ㄅㄥˋ","post":"亂跳的小兔子，小朋友們興奮地歡呼連連。","pos":"動","def":"跳躍、騰躍"},{"pre":"這部動畫電影色彩絢麗、故事感人，足以","char":"媲","zhu":"ㄆㄧˋ","post":"美國際頂尖名作。","pos":"動","def":"比美、相當"},{"pre":"春風吹","char":"拂","zhu":"ㄈㄨˊ","post":"過水面，激起層層美麗的波紋。","pos":"動","def":"輕輕掠過、吹拂"},{"pre":"這座高聳的大理石柱彷彿","char":"擎","zhu":"ㄑㄧㄥˊ","post":"天巨柱，支撐起整座宏偉的殿堂。","pos":"動","def":"舉起、高托"}]}];
+const RAW_FIX_DATA = [];
+const RAW_DEF_DATA = ["*與日逐走*：指追著太陽跑。*走*，跑。", "*入日*：此指靠近太陽。", "*大澤*：面積廣大的湖泊。", "*鄧林*：即樹林。", "*處士*：泛指未做過官的讀書人。", "*說*：通「悅」，喜悅。", "*廩食*：公家供給的糧食，此指俸祿。", "*以*：比照。"];
+const RAW_SS_DATA = [];
 const RAW_IDIOM_DATA = [{"t":"擎天之柱","cat":"成語釋義對應","def":"能夠支撐天穹的巨大柱子。比喻能擔當國家天下重大重任的棟樑之才。","ex":"諸葛亮鞠躬盡瘁輔佐兩代漢室，真可謂是蜀漢政權的_____。"},{"t":"開天闢地","cat":"成語釋義對應","def":"盤古開天闢地創造宇宙。比喻前所未有的偉大創舉或翻天覆地的歷史變革。","ex":"網際網路與人工智慧的誕生，開創了人類科技文明_____的新時代。"},{"t":"吉光片羽","cat":"成語釋義對應","def":"古代神獸吉光的一片羽毛。比喻殘餘留存下來的極其珍貴罕見的文物或書畫藝術真跡。","ex":"這座博物館收藏的宋代青瓷真品雖只餘殘件，但對考古學界而言無異於_____。"},{"t":"驚弓之鳥","cat":"成語釋義對應","def":"受過弓箭射傷的鳥，一聞弦響便驚惶。比喻曾遭遇重大驚嚇磨難，遇類似境況便心生恐慌不安之人。","ex":"經歷過大地震災情後，他一感到輕微晃動便宛如_____般驚慌失措。"},{"t":"塞翁失馬","cat":"成語釋義對應","def":"邊境老翁丟失馬匹反而得福。比喻世事禍福相依互轉，不能以一時得失妄下定論。","ex":"這次考試失利雖可惜，但也讓他發現盲點，正所謂「_____，焉知非福」。"},{"t":"守株待兔","cat":"成語釋義對應","def":"守在樹樁旁等待兔子撞樹而死。比喻拘泥保守不知變通，或心存僥倖妄想不勞而獲。","ex":"學習必須主動發問探究，若只是坐在教室裡_____，學業絕難進步。"},{"t":"黔驢技窮","cat":"成語釋義對應","def":"黔地的驢子用盡了僅有的幾招本事。比喻拙劣微薄的本領技巧已經施展完畢，暴露出虛弱的本質。","ex":"歹徒在警方的層層包圍質問下早已_____，只得束手就擒。"},{"t":"揠苗助長","cat":"成語釋義對應","def":"強行將禾苗拔高企圖加速其成長。比喻急於求成而不遵循客觀規律，反而造成損害惡果。","ex":"教育孩子應順應其身心成長規律，若過早逼迫超前學習，往往只會_____。"},{"t":"天衣無縫","cat":"成語釋義對應","def":"仙女的衣裳沒有針線縫痕。比喻事物精妙周密無懈可擊，或詩文渾然天成毫無斧鑿痕跡。","ex":"這首抒情詩意境優美深遠，文辭對仗工整，堪稱_____的千古絕唱。"},{"t":"夜郎自大","cat":"成語釋義對應","def":"漢代夜郎國君不知漢朝疆域廣大而妄自尊大。比喻人自不量力，狂妄自大。","ex":"他剛學了點皮毛就狂妄地以大師自居，這種_____的做派引來眾人恥笑。"},{"t":"掩耳盜鈴","cat":"成語情境運用","def":"摀住自己的耳朵去偷鈴鐺。比喻企圖瞞騙別人，實際上只是自欺欺人。","ex":"用冠冕堂皇的謊言掩飾貪污違法的事實，這種_____的行徑遲早會被拆穿。"},{"t":"濫竽充數","cat":"成語情境運用","def":"不會吹竽的南郭先生混在宮廷樂隊中冒充行家。比喻沒有真才實學的人混在行家裡湊數冒充。","ex":"促銷活動中少數黑心商人拿劣質贗品_____，消費者務必擦亮雙眼。"},{"t":"杞人憂天","cat":"成語情境運用","def":"古代杞國人整天擔心天崩地陷。比喻缺乏根據的無謂憂慮與自尋煩惱。","ex":"這座大橋建造時經過嚴格耐震測試，結構穩固無比，你大可不必_____。"},{"t":"鷸蚌相爭","cat":"成語情境運用","def":"鷸鳥啄食河蚌，蚌合殼夾住鳥喙，雙方相持不下被漁夫一網打盡。比喻雙方互不相讓，反而讓第三者坐收漁利。","ex":"兩大龍頭企業削價競爭互不相讓，_____的結果反倒讓新創公司趁勢崛起。"},{"t":"畫餅充飢","cat":"成語情境運用","def":"在紙上畫出餅來解飢餓。比喻徒有空泛願景想像，卻無法解決真實問題或滿足實質需求。","ex":"專案企劃案如果缺乏具體執行步驟，光提宏大口號也不過是_____而已。"},{"t":"愚公移山","cat":"成語精選選擇","def":"愚公立志移平門前大山。比喻下定決心、堅持不懈，終能克服萬難達成目標。","ex":"只要我們拿出_____的精神，再艱鉅複雜的研發難題也終將被攻克。"},{"t":"狐假虎威","cat":"成語精選選擇","def":"狐狸假借老虎的威勢恐嚇森林百獸。比喻憑藉他人的權勢地位來欺凌恐嚇旁人。","ex":"他仗著親戚是公司董事便在部門裡大呼小叫，這種_____的小人最令人厭惡。"},{"t":"朝三暮四","cat":"成語精選選擇","def":"狙公養猴以欺瞞手法餵食橡實。比喻心意不定、反覆無常，或使用狡詐手段欺騙他人。","ex":"訂好的訓練計畫必須貫徹執行，切不可隨興_____、三天打魚兩天曬網。"},{"t":"亡羊補牢","cat":"成語精選選擇","def":"羊走失後趕快修補羊圈。比喻遭遇失敗或犯錯後及時設法補救，猶未為晚。","ex":"發現資安漏洞後立刻更新防火牆，正所謂_____，能避免更嚴重的損失。"}];
 
 // ==========================================

@@ -488,7 +488,7 @@ body.mode-advanced {
         <input type="radio" name="qType" value="char" checked>
         <div class="type-card-info">
           <span class="type-badge" style="background:#4f46e5;">國字注音</span>
-          <span class="type-desc">40 題・看題目答注音與詞字解釋</span>
+          <span class="type-desc">24 題・看題目答注音與詞字解釋</span>
         </div>
       </label>
 
@@ -496,7 +496,7 @@ body.mode-advanced {
         <input type="radio" name="qType" value="fix">
         <div class="type-card-info">
           <span class="type-badge" style="background:#0d9488;">改錯字特訓</span>
-          <span class="type-desc">3 大短文・12 錯字精準抓漏</span>
+          <span class="type-desc">3 大短文・10 錯字精準抓漏</span>
         </div>
       </label>
 
@@ -504,23 +504,7 @@ body.mode-advanced {
         <input type="radio" name="qType" value="def">
         <div class="type-card-info">
           <span class="type-badge" style="background:#9333ea;">注釋填空</span>
-          <span class="type-desc">18 題・關鍵詞遮罩背誦加深記憶</span>
-        </div>
-      </label>
-
-      <label class="type-card-label">
-        <input type="radio" name="qType" value="ss_basic">
-        <div class="type-card-info">
-          <span class="type-badge" style="background:#0284c7;">形音義 (初階)</span>
-          <span class="type-desc">表格記憶・滂/霹/懾等字音義辨析</span>
-        </div>
-      </label>
-
-      <label class="type-card-label">
-        <input type="radio" name="qType" value="ss_adv">
-        <div class="type-card-info">
-          <span class="type-badge" style="background:#2563eb;">形音義 (進階)</span>
-          <span class="type-desc">拖曳填空・左側銀行與即時錯誤標記</span>
+          <span class="type-desc">17 題・紅框關鍵詞遮罩背誦加深記憶</span>
         </div>
       </label>
 
@@ -528,7 +512,7 @@ body.mode-advanced {
         <input type="radio" name="qType" value="idiom_def">
         <div class="type-card-info">
           <span class="type-badge" style="background:#059669;">成語 (看解釋)</span>
-          <span class="type-desc">10 題・看解釋四選一與釋義展開</span>
+          <span class="type-desc">18 題・看解釋四選一與釋義展開</span>
         </div>
       </label>
 
@@ -745,10 +729,6 @@ body.mode-advanced {
             <div class="wb-stat-label">注釋填空</div>
         </div>
         <div class="wb-stat-card">
-            <div class="wb-stat-num" id="wb-stat-ss">0</div>
-            <div class="wb-stat-label">形音義辨析</div>
-        </div>
-        <div class="wb-stat-card">
             <div class="wb-stat-num" id="wb-stat-idiom">0</div>
             <div class="wb-stat-label">成語加油站</div>
         </div>
@@ -782,7 +762,6 @@ body.mode-advanced {
         <button class="wb-filter-btn" onclick="filterWrongBook('char', this)">🔤 國字注音</button>
         <button class="wb-filter-btn" onclick="filterWrongBook('fix', this)">✍️ 改錯字</button>
         <button class="wb-filter-btn" onclick="filterWrongBook('def', this)">📖 注釋填空</button>
-        <button class="wb-filter-btn" onclick="filterWrongBook('ss', this)">🔥 形音義</button>
         <button class="wb-filter-btn" onclick="filterWrongBook('idiom', this)">🌟 成語</button>
     </div>
 
@@ -799,8 +778,8 @@ const APP_TITLE = "B2自學1六朝志怪小說選_國寶國文練功房[練習�
 
 const RAW_CHAR_DATA = [{"num":1,"idiom":"冷風「颼」颼","sound":"ㄙㄡ","phraseDef":"凜冽刺骨的寒風穿堂呼嘯吹掠、發出陣陣颼颼聲響。","charDef":"颼，音ㄙㄡ，形容冷風吹拂呼嘯聲。","targetChar":"颼"},{"num":2,"idiom":"曹「丕」","sound":"ㄆㄧ","phraseDef":"三國魏文帝，曹操次子，傑出政治家與建安文學巨匠，撰有《典論·論文》。","charDef":"丕，音ㄆㄧ，人名用字，宏大也。","targetChar":"丕"},{"num":3,"idiom":"「ㄊㄨㄛˋ」液","sound":"唾","phraseDef":"口腔唾腺所自然分泌出來有助潤滑與澱粉消化的口水津液。","charDef":"唾，口水唾沫口中津液。","targetChar":"ㄊㄨㄛˋ"},{"num":4,"idiom":"「軼」事小說","sound":"ㄧˋ","phraseDef":"記錄正史帝王本紀未曾收錄的名流遺聞、生動逸事的故事文類。","charDef":"軼，音ㄧˋ，散失不入正史之佚事野史。","targetChar":"軼"},{"num":5,"idiom":"「ㄇㄨˋ」穴","sound":"墓","phraseDef":"在地下開鑿挖成用以安放棺木靈柩、安葬長眠先人的地下墓穴室。","charDef":"墓，埋葬死者遺體骨骸之墳墓地穴。","targetChar":"ㄇㄨˋ"},{"num":6,"idiom":"「ㄎㄠˇ」問","sound":"拷","phraseDef":"在審訊牢獄中使用皮鞭大杖酷刑拷打以強逼囚犯口供證詞。","charDef":"拷，使用刑杖刑訊逼供審問。","targetChar":"ㄎㄠˇ"},{"num":7,"idiom":"孝「悌」","sound":"ㄊㄧˋ","phraseDef":"孝順尊養父母高堂、友愛恭敬兄長姊妹的儒家至善傳統家庭倫理。","charDef":"悌，音ㄊㄧˋ，敬愛兄長、兄友弟恭順服。","targetChar":"悌"},{"num":8,"idiom":"聊「齋」志異","sound":"ㄓㄞ","phraseDef":"清代蒲松齡所著經典文言短篇鬼怪神狐小說巨著，借神怪狐仙諷喻世態。","charDef":"齋，書齋書齋書房名稱。","targetChar":"齋"},{"num":9,"idiom":"「ㄓㄨㄟˋ」滿","sound":"綴","phraseDef":"繁密均勻地鑲嵌點綴覆蓋在衣袍或枝頭各處表面上。","charDef":"綴，連接點綴、飾物鑲綴。","targetChar":"ㄓㄨㄟˋ"},{"num":10,"idiom":"「ㄙㄨㄛˇ」碎","sound":"瑣","phraseDef":"零星瑣細雜亂無章、無關宏旨大局的細微小事。","charDef":"瑣，細碎零星雜碎之事。","targetChar":"ㄙㄨㄛˇ"},{"num":11,"idiom":"季節更「迭」","sound":"ㄉㄧㄝˊ","phraseDef":"春夏秋冬四季年華規律交替流轉、往復更替交迭。","charDef":"迭，音ㄉㄧㄝˊ，輪替交替輪番更迭。","targetChar":"迭"},{"num":12,"idiom":"聲「ㄗㄜˊ」ㄗㄜˊ","sound":"咋","phraseDef":"連連咂嘴咋舌讚嘆、驚異佩服不已的讚譽聲浪不絕於耳。","charDef":"咋，咋舌嘆奇、咂嘴驚嘆貌。","targetChar":"ㄗㄜˊ"},{"num":13,"idiom":"按圖「ㄙㄨㄛˇ」驥","sound":"索","phraseDef":"拿著相馬良圖去搜尋千里良駒。比喻做事死抱教條不知因應變通。","charDef":"索，搜尋探求追索。","targetChar":"ㄙㄨㄛˇ"},{"num":14,"idiom":"紫「ㄐㄧㄥ」樹","sound":"荊","phraseDef":"落葉小喬木，春日開燦爛紫紅小花，古代文獻常用田真兄弟紫荊樹寓手足和睦。","charDef":"荊，木本植物名，紫荊。","targetChar":"ㄐㄧㄥ"},{"num":15,"idiom":"撕下衣「ㄅㄞˇ」","sound":"襬","phraseDef":"猛然撕扯下袍服最下端隨步覆飄展的下擺布料衣緣。","charDef":"襬，長袍下垂之衣擺底緣。","targetChar":"ㄅㄞˇ"},{"num":16,"idiom":"枯「萎」","sound":"ㄨㄟ","phraseDef":"草木缺乏水分滋養，花葉枯黃凋謝衰亡枯槁。","charDef":"萎，枯死乾瘪、草木凋落枯萎。","targetChar":"萎"},{"num":17,"idiom":"「漕」「漼」作聲","sound":"ㄘㄠˊ ㄘㄨㄟˇ","phraseDef":"重物落入深水激盪四溢、深水浪湧翻騰發出的沉悶水響聲。","charDef":"漕漼，重物入水波浪激盪聲。漕，ㄘㄠˊ。漼，ㄘㄨㄟˇ。","targetChar":"漕」「漼"},{"num":18,"idiom":"墳「ㄓㄨㄥˇ」","sound":"塚","phraseDef":"高高堆壘黃土成丘、安葬死者骨骸靈柩的墳塚墓地丘陵。","charDef":"塚，高大隆起成丘之古墓墳塚。","targetChar":"ㄓㄨㄥˇ"},{"num":19,"idiom":"「宛」市","sound":"ㄩㄢ","phraseDef":"東漢時期南陽宛縣繁華熱鬧的商賈集市市街街市。","charDef":"宛，音ㄩㄢ，古南陽宛縣地名用字。","targetChar":"宛"},{"num":20,"idiom":"宅「ㄉㄧˋ」","sound":"第","phraseDef":"王公貴族世家士大夫居住的規模宏闊豪華院落高宅府邸。","charDef":"第，貴族高官之私家宅邸府第。","targetChar":"ㄉㄧˋ"},{"num":21,"idiom":"「ㄉㄠˋ」賊","sound":"盜","phraseDef":"打家劫舍強取豪奪或潛入民宅竊取他人珍寶財產的凶惡歹徒賊寇。","charDef":"盜，搶劫行竊侵占財物之寇盜。","targetChar":"ㄉㄠˋ"},{"num":22,"idiom":"「ㄕㄨㄚˇ」花招","sound":"耍","phraseDef":"使出狡獪虛偽把戲花招以掩人耳目、矇騙算計他人。","charDef":"耍，玩弄施展小技倆小聰明。","targetChar":"耍"},{"num":23,"idiom":"「ㄒㄧㄝˊ」惡","sound":"邪","phraseDef":"品行極度不正、狠毒殘忍違背天理良善之邪惡惡行。","charDef":"邪，不正偏邪、陰險惡毒。","targetChar":"ㄒㄧㄝˊ"},{"num":24,"idiom":"「ㄖㄠˊ」富趣味","sound":"饒","phraseDef":"富含深厚極其引人入勝的風趣韻味與幽默詼諧情調。","charDef":"饒，豐富充盈、饒足充沛。","targetChar":"ㄖㄠˊ"}];
 const RAW_FIX_DATA = [{"question":"1. 自從妻子離世後，他終日藉酒澆愁，不到一個月，已形容枯稿，不成人型。","core":"借槁形","answer":"藉酒澆愁➔「借」酒澆愁、形容枯稿➔形容枯「槁」、不成人型➔不成人「形」。","note":"【錯別字精準對照】：\u003cbr\u003e• 藉➔借：借酒澆愁指藉由飲酒來排遣心中的憂愁。\u003cbr\u003e• 稿➔槁：枯槁形容面容消瘦、容顏衰敗憔悴。\u003cbr\u003e• 型➔形：人形指人的體態樣貌。"},{"question":"2. 那潼房屋據說常發生靈意事件，每到半夜，總會在屋內聽到一名女子哀戚的哭聲，令人毛骨聳然。","core":"幢異悚","answer":"那潼房屋➔那「幢」房屋、靈意事件➔靈「異」事件、毛骨聳然➔毛骨「悚」然。","note":"【錯別字精準對照】：\u003cbr\u003e• 潼➔幢：幢為計算建築物的量詞。\u003cbr\u003e• 意➔異：靈異指怪異離奇之超自然現象。\u003cbr\u003e• 聳➔悚：毛骨悚然形容極度恐懼害怕，毛髮骨節發麻立起。"},{"question":"3. 相傳后羿是遠古時期的國王，力大無窮又簫勇善戰，專精於射箭，但個性殘暴，濫施刻政，使得民不了生、怨生載道。","core":"驍苛聊聲","answer":"簫勇善戰➔「驍」勇善戰、刻政➔「苛」政、民不了生➔民不「聊」生、怨生載道➔怨「聲」載道。","note":"【錯別字精準對照】：\u003cbr\u003e• 簫➔驍：驍勇善戰指矯健勇猛、善於作戰打仗。\u003cbr\u003e• 刻➔苛：苛政指暴虐繁苛的政令稅賦。\u003cbr\u003e• 了➔聊：民不聊生指人民無法依憑生活，日子痛苦不堪。\u003cbr\u003e• 生➔聲：怨聲載道指群眾的怨恨聲音充滿道路。"}];
-const RAW_DEF_DATA = ["*何所*：什麼地方。", "*極*：此指疲累。", "*共迭相擔*：互相輪流背負對方 。迭，音ㄉㄧㄝˊ，輪流。 擔，音ㄉㄢ，背負。", "*大善*：非常好。", "*將*：在此有「可能」、「或許」之意。", "*因*：於是。", "*如是再三*：像這樣（輪流背負）好幾次。是，此、這。", "*鬼悉何所畏忌*：鬼都害怕忌諱些什麼？悉，都、全。何所，什麼。 忌，忌諱。", "*唾*：音ㄊㄨㄛˋ，吐口水。", "*了*：音ㄌㄧㄠˇ，完全。", "*漕漼*：音ㄘㄠˊ ㄘㄨㄟˇ，形容渡水時所發出的聲響。", "*咋咋*：形容鬼叫的聲音。咋，音ㄗㄜˊ。", "*索下*：指鬼要求定伯放他下來。索，要求。", "*徑*：直接。", "*京兆*：漢代京師。", "*生資*：指家產。", "*斫*：音ㄓㄨㄛˊ，以刀斧砍削。", "*太中大夫*：職官名。古代職掌議論的官員。"];
-const RAW_SS_DATA = [{"title":"【字形音義重點辨析】第 1 組：颼 vs 餿 vs 艘","candidates":[{"t":"颼","z":"ㄙㄡ"},{"t":"餿","z":"ㄙㄡ"},{"t":"艘","z":"ㄙㄠ"}],"questions":[{"pre":"深冬夜晚，寒風","char":"颼","zhu":"ㄙㄡ","post":"颼地吹過空曠的荒野，倍感淒清。","pos":"形","def":"風聲呼嘯的樣子"},{"pre":"天氣炎熱，這碗飯菜如果沒有及時冷藏，容易變質發散出","char":"餿","zhu":"ㄙㄡ","post":"味。","pos":"形","def":"食物變酸變質"},{"pre":"碼頭邊整齊停靠著一","char":"艘","zhu":"ㄙㄠ","post":"艘即將啟航出海的遠洋漁船。","pos":"名","def":"船隻之計算量詞"}]},{"title":"【字形音義重點辨析】第 2 組：軼 vs 佚 vs 跌","candidates":[{"t":"軼","z":"ㄧˋ"},{"t":"佚","z":"ㄧˋ"},{"t":"跌","z":"ㄉㄧㄝˊ"}],"questions":[{"pre":"《世說新語》生動描繪了魏晉名士的生平","char":"軼","zhu":"ㄧˋ","post":"事與言行風采。","pos":"名","def":"正史以外的散佚事蹟"},{"pre":"這首古代民歌年代久遠，原作者姓名早已失傳，故署名為","char":"佚","zhu":"ㄧˋ","post":"名。","pos":"形","def":"遺失、散佚"},{"pre":"雨天路面濕滑，行走在斜坡上要小心，以免滑","char":"跌","zhu":"ㄉㄧㄝˊ","post":"受傷。","pos":"動","def":"跌跤、摔倒"}]},{"title":"【字形音義重點辨析】第 3 組：唾 vs 捶 vs 陲","candidates":[{"t":"唾","z":"ㄊㄨㄛˋ"},{"t":"捶","z":"ㄔㄨㄟˊ"},{"t":"陲","z":"ㄔㄨㄟˊ"}],"questions":[{"pre":"只要我們平時準備充足，這場比賽的勝利可說是","char":"唾","zhu":"ㄊㄨㄛˋ","post":"手可得。","pos":"動","def":"唾手：比喻極容易辦到"},{"pre":"走了一整天的路，爺爺坐在沙發上輕輕","char":"捶","zhu":"ㄔㄨㄟˊ","post":"打著痠痛的膝蓋。","pos":"動","def":"用拳頭或器具敲打"},{"pre":"古代將士遠戍邊","char":"陲","zhu":"ㄔㄨㄟˊ","post":"，長年頂風冒雪，衛國保家。","pos":"名","def":"邊疆、國境邊緣"}]}];
+const RAW_DEF_DATA = ["*何所*：什麼地方。", "極：此指*疲累*。", "共迭相擔：*互相輪流背負對方*。迭，音*ㄉㄧㄝˊ*，*輪流*。擔，音*ㄉㄢ*，*背負*。", "*大善*：非常好。", "將：在此有「*可能*」、「*或許*」之意。", "因：*於是*。", "*如是再三*：像這樣（輪流背負）好幾次。*是*，此、這。", "*鬼悉何所畏忌*：鬼都害怕忌諱些什麼？悉，*都*、*全*。何所，*什麼*。忌，*忌諱*。", "唾：音*ㄊㄨㄛˋ*，吐口水。", "了：音*ㄌㄧㄠˇ*，完全。", "漕漼：音*ㄘㄠˊ ㄘㄨㄟˇ*，形容*渡水時*所發出的聲響。", "咋咋：形容*鬼叫*的聲音。咋，音*ㄗㄜˊ*。", "索下：指鬼要求定伯放他下來。索，*要求*。", "徑：*直接*。", "*京兆*：漢代京師。", "生資：指*家產*。", "斫：音*ㄓㄨㄛˊ*，以*刀斧砍削*。"];
+const RAW_SS_DATA = [];
 const RAW_IDIOM_DATA = [{"t":"鬼使神差","cat":"成語精選選擇","def":"形容事出偶然卻陰錯陽差地吻合或身不由己做出意想不到的事。","ex":"這件事彷彿_____，冥冥之中早有注定，實在是奇妙的巧合。"},{"t":"眾口鑠金","cat":"成語精選選擇","def":"眾人的言論能把金屬熔化。比喻輿論威力強大，亦指流言蜚語積多足以混淆黑白是非。","ex":"網路上的未經證實的謠言威力驚人，正所謂_____，常令無辜者深受傷害。"},{"t":"錙銖必較","cat":"成語釋義對應","def":"連極微小的錢財或利益都要斤斤計較。形容為人極端吝嗇計較。","ex":"他做生意_____，連一毛錢的零頭都不肯讓步，難免失掉顧客的信任。"},{"t":"眾志成城","cat":"成語釋義對應","def":"眾人同心協力，力量堅固得像城堡一樣。比喻團結一致力量巨大。","ex":"只要全體國民_____、攜手抗疫，必定能度過任何艱難險阻。"},{"t":"同心斷金","cat":"成語釋義對應","def":"二人團結一心，其銳利可以切斷金屬。比喻同心協力，堅定不移。","ex":"他們兄弟倆在事業上攜手並進、_____，成功打造出知名的跨國企業。"},{"t":"戮力同心","cat":"成語釋義對應","def":"齊心合力，團結一致。","ex":"面對艱鉅的工程挑戰，研發團隊全體同仁_____，終於克服了各項技術瓶頸。"},{"t":"數白論黃","cat":"成語釋義對應","def":"計算白銀與黃金。比喻計較金錢利益。","ex":"朋友之間相處貴在真誠相待，切不可整日_____、計較利益。"},{"t":"分斤撥兩","cat":"成語釋義對應","def":"斤斤計較微小的分量與利益。形容過度計較。","ex":"買賣時若總是_____，得理不饒人，往往容易引起不必要的爭執。"},{"t":"鬼畫桃符","cat":"成語情境運用","def":"比喻字跡潦草混亂，難以辨識。","ex":"弟弟寫作業時字跡十分潦草，猶如_____，連老師都看不懂他在寫什麼。"},{"t":"裝神弄鬼","cat":"成語情境運用","def":"比喻玩弄狡猾的手段或製造神秘假象來欺騙迷惑他人。","ex":"你少在那邊_____了，這種拙劣的把戲早就被我識破了。"},{"t":"鬼話連篇","cat":"成語情境運用","def":"滿口都是胡扯荒謬的鬼話謊言。","ex":"他這個人向來滿嘴跑火車、_____，你千萬不要輕信他的話。"},{"t":"牛鬼蛇神","cat":"成語情境運用","def":"比喻形形色色的壞人或社會渣滓。","ex":"這條治安混亂的街道上盤踞著各路_____，夜間行經時務必提高警覺。"},{"t":"鬼迷心竅","cat":"成語情境運用","def":"像被鬼魅迷惑了心智。比喻一時糊塗，受不良誘惑而做出荒唐或違法之事。","ex":"他一時_____，竟挪用公款去賭博，如今東窗事發後悔莫及。"},{"t":"鬼斧神工","cat":"成語情境運用","def":"形容建築、雕塑或自然景觀技藝精巧絕倫，渾然天成。","ex":"太魯閣峽谷奇岩聳立、雄奇壯麗，真可謂是大自然_____的傑作。"},{"t":"萬眾一心","cat":"成語精選辨析","def":"千萬人同有一顆心。形容全體民眾團結一致。","ex":"全國人民_____，全力投入震災救援與災後重建工作。"},{"t":"精誠團結","cat":"成語精選辨析","def":"抱持著無比真誠的心團結在一起。","ex":"團隊唯有_____、互相信賴，才能在激烈的競賽中奪得佳績。"},{"t":"同心協力","cat":"成語精選辨析","def":"齊心合力共同工作。","ex":"社區居民_____打掃環境，讓老舊社區煥然一新。"},{"t":"神鬼莫測","cat":"成語精選辨析","def":"連神鬼都無法測度。形容計策謀略極其神妙莫測。","ex":"這位圍棋棋王的布局精妙深奧、_____，令對手防不勝防。"}];
 
 // ==========================================

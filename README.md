@@ -38,33 +38,33 @@
 | **B1L06** | 心囚 | 杏林子 | 注音國字38題、改錯4題、注釋13題、形音義3組、成語19題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l06-heart-prisoner.html) |
 | **B1L07** | 兒時記趣 | 沈復 | 注音國字31題、改錯3題、注釋20題、形音義5組、成語19題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l07-childhood-memories.html) |
 | **B1L08** | 朋友相交 | 陳之藩 | 注音國字28題、改錯2題、注釋18題、形音義4組、成語18題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l08-friendship.html) |
-| **B1L09** | 音樂家與職籃巨星 | 王溢嘉 | 注音國字35題、改錯3題、注釋17題、形音義4組、成語17題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l09-musician-and-basketball-star.html) |
-| **B1自學1** | 古代神話與寓言選 | 山海經/莊子/戰國策等 | 注音國字22題、改錯2題、注釋8題、形音義2組、成語19題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1self01-ancient-myths-fables.html) |
+| **B1L09** | 音樂家與職籃巨星 | 王溢嘉 | 注音國字35題、改錯3題、注釋16題、形音義4組、成語17題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1l09-musician-and-basketball-star.html) |
+| **B1自學1** | 古代神話與寓言選 | 山海經/莊子/戰國策等 | 注音國字22題、注釋8題、成語19題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b1self01-ancient-myths-fables.html) |
 
 ### 📗 第 2 冊 (國一下)
 | 課次代碼 | 課次名稱 | 篇名 / 作者 | 題型收錄概況 | 線上練習網址 (點擊直接開啟) |
 | :---: | :--- | :--- | :--- | :--- |
 | **B2L01** | 聲音鐘 | 陳冠學 | 注音國字35題、改錯2題、注釋10題、形音義3組、成語21題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l01-sound-clock.html) |
 | **B2L03** | 紙船印象 | 洪醒夫 | 注音國字28題、改錯1題、注釋19題、形音義3組、成語22題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l03-paper-boat-impression.html) |
-| **B2L04** | 小詩選 | 白靈 (風) / 杜十三 (跳水) | 注音國字38題、改錯2題、注釋8題、形音義3組、成語19題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l04-short-poems.html) |
+| **B2L04** | 小詩選 | 白靈 (風) / 杜十三 (跳水) | 注音國字38題、改錯2題、注釋3題、形音義3組、成語19題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l04-short-poems.html) |
 | **B2L05** | 近體詩選 | 李白 / 杜甫 / 王之渙 | 注音國字30題、改錯2題、注釋14題、形音義2組、成語18題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l05-jinti-poems.html) |
 | **B2L07** | 五柳先生傳 | 陶淵明 | 注音國字27題、改錯3題、注釋25題、形音義3組、成語22題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l07-biography-of-five-willows.html) |
 | **B2L08** | 摩登土產鳳梨酥 | 焦桐 | 注音國字36題、改錯1題、注釋11題、形音義3組、成語20題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l08-modern-pineapple-cake.html) |
 | **B2L09** | 謝天 | 陳之藩 | 注音國字24題、改錯2題、注釋14題、形音義3組、成語22題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2l09-thanks-to-heaven.html) |
-| **B2自學1** | 六朝志怪小說選 | 曹丕《列異傳》 | 注音國字24題、改錯3題、注釋18題、形音義3組、成語18題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2self01-liuchao-zhiguai.html) |
+| **B2自學1** | 六朝志怪小說選 | 曹丕《列異傳》 | 注音國字24題、改錯3題、注釋17題、成語18題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b2self01-liuchao-zhiguai.html) |
 
 ### 📕 第 3 冊 (國二上)
 | 課次代碼 | 課次名稱 | 篇名 / 作者 | 題型收錄概況 | 線上練習網址 (點擊直接開啟) |
 | :---: | :--- | :--- | :--- | :--- |
 | **B3L01** | 田園之秋選 | 陳冠學 | 注音國字40題、改錯3題、注釋18題、形音義3組、成語19題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l01-autumn.html) |
 | **B3L02** | 古詩選 | 迢迢牽牛星 / 慈烏夜啼 | 注音國字40題、改錯2題、注釋25題、形音義3組、成語10題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l02-ancient-poems.html) |
-| **B3L03** | 下雨天，真好 | 琦君 | 注音國字32題、改錯1題、注釋16題、形音義2組、成語10題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l03-rainy-day.html) |
+| **B3L03** | 下雨天，真好 | 琦君 | 注音國字32題、改錯1題、注釋14題、形音義2組、成語10題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l03-rainy-day.html) |
 | **B3L04** | 愛蓮說 | 周敦頤 | 注音國字40題、改錯2題、注釋15題、形音義4組、成語10題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l04-lotus.html) |
 | **B3L05** | 生命中的碎珠 | 琹涵 | 注音國字30題、改錯2題、注釋11題、形音義3組、成語6題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l05-beads-of-life.html) |
 | **B3L06** | 鳥 | 梁實秋 | 注音國字40題、改錯2題、注釋23題、形音義4組、成語8題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l06-birds.html) |
-| **B3L07** | 張釋之執法 | 司馬遷《史記》 | 注音國字35題、改錯4題、注釋25題、形音義2組、成語18題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l07-justice-zhang.html) |
+| **B3L07** | 張釋之執法 | 司馬遷《史記》 | 注音國字35題、改錯4題、注釋24題、形音義2組、成語18題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l07-justice-zhang.html) |
 | **B3L09** | 一棵開花的樹 | 席慕蓉 | 注音國字35題、改錯2題、注釋3題、形音義2組、成語19題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l09-blooming-tree.html) |
-| **B3自學1** | 世說新語選 | 劉義慶 | 注音國字16題、改錯1題、注釋15題、形音義2組、成語18題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3self01-shishuo-xinyu.html) |
+| **B3自學1** | 世說新語選 | 劉義慶 | 注音國字16題、改錯1題、注釋13題、成語18題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3self01-shishuo-xinyu.html) |
 
 ### 📙 第 4 冊 (國二下)
 | 課次代碼 | 課次名稱 | 篇名 / 作者 | 題型收錄概況 | 線上練習網址 (點擊直接開啟) |
