@@ -1,6 +1,6 @@
 # 國寶國文練功房【練習神器】線上題庫系統
 
-本專案收錄國中翰林版國文**第 1 冊（國一上）、第 2 冊（國一下）、第 3 冊（國二上）**共 26 課之「國寶國文練功房【練習神器】」互動教學網頁，支援電腦與行動裝置（RWD）離線學習。
+本專案收錄國中翰林版國文**第 1 冊（國一上）、第 2 冊（國一下）、第 3 冊（國二上）、第 4 冊（國二下）**共 36 課之「國寶國文練功房【練習神器】」互動教學網頁，支援電腦與行動裝置（RWD）離線學習。
 
 🌐 **GitHub Pages 線上總入口**：[https://oaoadna-1313.github.io/kuobao_practice/](https://oaoadna-1313.github.io/kuobao_practice/)
 
@@ -66,7 +66,21 @@
 | **B3L09** | 一棵開花的樹 | 席慕蓉 | 注音國字35題、改錯2題、注釋3題、形音義2組、成語19題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3l09-blooming-tree.html) |
 | **B3自學1** | 世說新語選 | 劉義慶 | 注音國字16題、改錯1題、注釋15題、形音義2組、成語18題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b3self01-shishuo-xinyu.html) |
 
+### 📙 第 4 冊 (國二下)
+| 課次代碼 | 課次名稱 | 篇名 / 作者 | 題型收錄概況 | 線上練習網址 (點擊直接開啟) |
+| :---: | :--- | :--- | :--- | :--- |
+| **B4L01** | 運動家的風度 | 羅家倫 | 注音國字32題、改錯1題、注釋12題、形音義2組、成語16題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b4l01-sportsmanship.html) |
+| **B4L02** | 木蘭詩 | 佚名（北朝民歌） | 注音國字28題、改錯1題、注釋28題、形音義3組、成語16題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b4l02-ballad-of-mulan.html) |
+| **B4L03** | 管好舌頭 | 黃永武 | 注音國字30題、改錯2題、注釋15題、形音義3組、成語16題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b4l03-mind-your-tongue.html) |
+| **B4L04** | 我所知道的康橋 | 徐志摩 | 注音國字32題、改錯1題、注釋32題、形音義3組、成語16題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b4l04-cambridge-i-know.html) |
+| **B4L05** | 陋室銘 | 劉禹錫 | 注音國字34題、改錯1題、注釋14題、形音義2組、成語17題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b4l05-humble-room-inscription.html) |
+| **B4L06** | 森林最優美的一天 | 徐仁修 | 注音國字24題、改錯2題、注釋8題、形音義2組、成語18題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b4l06-finest-day-in-forest.html) |
+| **B4L07** | 飛魚 | 廖鴻基 | 注音國字28題、改錯1題、注釋26題、形音義2組、成語15題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b4l07-flying-fish.html) |
+| **B4L08** | 空城計 | 羅貫中《三國演義》 | 注音國字32題、改錯1題、注釋30題、形音義2組、成語15題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b4l08-empty-fort-strategy.html) |
+| **B4L09** | 汨羅江神 | 余光中 | 注音國字34題、改錯2題、注釋9題、形音義3組、成語18題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b4l09-spirit-of-miluo-river.html) |
+| **B4自學1** | 唐宋筆記選 | 劉餗 / 歐陽脩 / 陸游等 | 注音國字24題、注釋8題、成語15題 | [開始練習](https://oaoadna-1313.github.io/kuobao_practice/b4self01-tang-song-notes.html) |
+
 ---
 
 ## 📁 部署清單說明
-- `國寶國文練功房練習神器_部署清單.xlsx`：完整收錄全冊 26 課之中英文檔名對照、線上連結與題數統計表。
+- `國寶國文練功房練習神器_部署清單.xlsx`：完整收錄全冊 36 課之中英文檔名對照、線上連結與題數統計表。
